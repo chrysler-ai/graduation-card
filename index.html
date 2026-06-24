@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Graduation Card</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="card">
+            <!-- Flowers around the card -->
+            <div class="flowers">
+                <div class="flower flower-top-left">
+                    <div class="petal"></div>
+                    <div class="petal"></div>
+                    <div class="petal"></div>
+                    <div class="petal"></div>
+                    <div class="petal"></div>
+                    <div class="center"></div>
+                </div>
+                <div class="flower flower-top-right">
+                    <div class="petal"></div>
+                    <div class="petal"></div>
+                    <div class="petal"></div>
+                    <div class="petal"></div>
+                    <div class="petal"></div>
+                    <div class="center"></div>
+                </div>
+                <div class="flower flower-bottom-left">
+                    <div class="petal"></div>
+                    <div class="petal"></div>
+                    <div class="petal"></div>
+                    <div class="petal"></div>
+                    <div class="petal"></div>
+                    <div class="center"></div>
+                </div>
+                <div class="flower flower-bottom-right">
+                    <div class="petal"></div>
+                    <div class="petal"></div>
+                    <div class="petal"></div>
+                    <div class="petal"></div>
+                    <div class="petal"></div>
+                    <div class="center"></div>
+                </div>
+            </div>
+
+            <!-- Main card content -->
+            <div class="card-content">
+                <h1 class="title">🎓 Congratulations aly HAPPY GRADUATION DAY! 🎓</h1>
+                
+                <!-- Gift Selection -->
+                <div class="gift-selector">
+                    <p class="selector-title">Choose your gift:</p>
+                    <div class="selector-buttons">
+                        <button class="gift-btn active" data-gift="gift1" id="giftBtn1">
+                            🌸 Gift 1: Flowers
+                        </button>
+                        <button class="gift-btn" data-gift="gift2" id="giftBtn2">
+                            💌 Gift 2: Letter
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Gift 1: Flowers Display -->
+                <div class="gift-content" id="giftContent1" style="display: block;">
+                    <div class="flowers-display">
+                        <p class="flowers-text">Beautiful flowers for your success! 🌸</p>
+                        <div class="large-flowers">
+                            <div class="flower-large flower-large-1">
+                                <div class="petal"></div>
+                                <div class="petal"></div>
+                                <div class="petal"></div>
+                                <div class="petal"></div>
+                                <div class="petal"></div>
+                                <div class="center"></div>
+                            </div>
+                            <div class="flower-large flower-large-2">
+                                <div class="petal"></div>
+                                <div class="petal"></div>
+                                <div class="petal"></div>
+                                <div class="petal"></div>
+                                <div class="petal"></div>
+                                <div class="center"></div>
+                            </div>
+                            <div class="flower-large flower-large-3">
+                                <div class="petal"></div>
+                                <div class="petal"></div>
+                                <div class="petal"></div>
+                                <div class="petal"></div>
+                                <div class="petal"></div>
+                                <div class="center"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Gift 2: Letter Display -->
+                <div class="gift-content" id="giftContent2" style="display: none;">
+                    <div class="letter">
+                        <p class="greeting">Dear ALY,</p>
+                        <p class="message">
+                            You have achieved something truly remarkable. Through dedication, hard work, and perseverance, 
+                            you have reached this momentous milestone. Today marks the beginning of an incredible new chapter 
+                            in your life, filled with endless possibilities and exciting adventures. 
+                        </p>
+                        <p class="message">
+                            May your future be as bright as your accomplishments. Wishing you success, happiness, and 
+                            unforgettable moments ahead! ILOVEYOUU SOO MUCHH! 💖
+                        </p>
+                        <p class="signature">With pride and best wishes,<br>Your ALY.</p>
+                    </div>
+                </div>
+
+                <button class="btn" id="celebrateBtn">Celebrate! 🎉</button>
+            </div>
+
+            <!-- Confetti effect -->
+            <div class="confetti-container" id="confettiContainer"></div>
+        </div>
+
+        <!-- Floating decorative elements -->
+        <div class="floating-elements">
+            <div class="star">✨</div>
+            <div class="star">✨</div>
+            <div class="star">✨</div>
+            <div class="star">✨</div>
+            <div class="star">✨</div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

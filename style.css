@@ -1,0 +1,482 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+}
+
+.container {
+    position: relative;
+    width: 100%;
+    height: 100vh;
+}
+
+.card {
+    background: white;
+    border-radius: 20px;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+    max-width: 600px;
+    width: 90%;
+    margin: 0 auto;
+    padding: 60px 40px;
+    position: relative;
+    animation: slideIn 0.8s ease-out;
+}
+
+@keyframes slideIn {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Flowers styling */
+.flowers {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+}
+
+.flower {
+    position: absolute;
+    width: 80px;
+    height: 80px;
+}
+
+.flower-top-left {
+    top: -20px;
+    left: -20px;
+    animation: sway 4s ease-in-out infinite;
+}
+
+.flower-top-right {
+    top: -20px;
+    right: -20px;
+    animation: sway 4s ease-in-out infinite 0.5s;
+}
+
+.flower-bottom-left {
+    bottom: -20px;
+    left: -20px;
+    animation: sway 4s ease-in-out infinite 1s;
+}
+
+.flower-bottom-right {
+    bottom: -20px;
+    right: -20px;
+    animation: sway 4s ease-in-out infinite 1.5s;
+}
+
+@keyframes sway {
+    0%, 100% {
+        transform: rotate(0deg) scale(1);
+    }
+    50% {
+        transform: rotate(5deg) scale(1.05);
+    }
+}
+
+.petal {
+    position: absolute;
+    width: 20px;
+    height: 30px;
+    background: #FF69B4;
+    border-radius: 50% 50% 50% 0;
+    top: 25px;
+    left: 30px;
+}
+
+.petal:nth-child(1) {
+    transform: rotate(0deg) translateY(-15px);
+}
+
+.petal:nth-child(2) {
+    transform: rotate(72deg) translateY(-15px);
+}
+
+.petal:nth-child(3) {
+    transform: rotate(144deg) translateY(-15px);
+}
+
+.petal:nth-child(4) {
+    transform: rotate(216deg) translateY(-15px);
+}
+
+.petal:nth-child(5) {
+    transform: rotate(288deg) translateY(-15px);
+}
+
+.flower .center {
+    position: absolute;
+    width: 15px;
+    height: 15px;
+    background: #FFD700;
+    border-radius: 50%;
+    top: 32.5px;
+    left: 32.5px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+}
+
+/* Card content */
+.card-content {
+    position: relative;
+    z-index: 10;
+    text-align: center;
+}
+
+/* Gift Selector */
+.gift-selector {
+    margin-bottom: 30px;
+    animation: fadeIn 0.8s ease-out;
+}
+
+.selector-title {
+    font-size: 1.1em;
+    color: #667eea;
+    font-weight: 600;
+    margin-bottom: 15px;
+}
+
+.selector-buttons {
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.gift-btn {
+    background: white;
+    color: #667eea;
+    border: 2px solid #667eea;
+    padding: 12px 25px;
+    font-size: 1em;
+    border-radius: 25px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-weight: 600;
+}
+
+.gift-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(102, 126, 234, 0.3);
+}
+
+.gift-btn.active {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    box-shadow: 0 5px 15px rgba(102, 126, 234, 0.4);
+}
+
+/* Gift Content */
+.gift-content {
+    animation: fadeIn 0.5s ease-out;
+    min-height: 250px;
+}
+
+/* Large Flowers Display */
+.flowers-display {
+    text-align: center;
+    padding: 20px;
+}
+
+.flowers-text {
+    font-size: 1.2em;
+    color: #764ba2;
+    margin-bottom: 30px;
+    font-weight: 600;
+}
+
+.large-flowers {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+.flower-large {
+    width: 120px;
+    height: 120px;
+    position: relative;
+    animation: bounce 2s ease-in-out infinite;
+}
+
+.flower-large-1 {
+    animation-delay: 0s;
+}
+
+.flower-large-2 {
+    animation-delay: 0.3s;
+}
+
+.flower-large-3 {
+    animation-delay: 0.6s;
+}
+
+.flower-large .petal {
+    position: absolute;
+    width: 30px;
+    height: 45px;
+    background: #FF1493;
+    border-radius: 50% 50% 50% 0;
+    top: 37.5px;
+    left: 45px;
+}
+
+.flower-large .petal:nth-child(1) {
+    transform: rotate(0deg) translateY(-30px);
+}
+
+.flower-large .petal:nth-child(2) {
+    transform: rotate(72deg) translateY(-30px);
+}
+
+.flower-large .petal:nth-child(3) {
+    transform: rotate(144deg) translateY(-30px);
+}
+
+.flower-large .petal:nth-child(4) {
+    transform: rotate(216deg) translateY(-30px);
+}
+
+.flower-large .petal:nth-child(5) {
+    transform: rotate(288deg) translateY(-30px);
+}
+
+.flower-large .center {
+    position: absolute;
+    width: 25px;
+    height: 25px;
+    background: #FFD700;
+    border-radius: 50%;
+    top: 47.5px;
+    left: 47.5px;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.2);
+}
+
+.title {
+    font-size: 2.5em;
+    color: #667eea;
+    margin-bottom: 30px;
+    animation: bounce 2s ease-in-out infinite;
+}
+
+@keyframes bounce {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-10px);
+    }
+}
+
+.letter {
+    background: linear-gradient(to bottom, #f8f9ff, #f0f1ff);
+    border-left: 5px solid #667eea;
+    border-radius: 10px;
+    padding: 30px;
+    margin: 30px 0;
+    text-align: left;
+    box-shadow: 0 5px 20px rgba(102, 126, 234, 0.1);
+    animation: fadeIn 1s ease-out 0.3s both;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+.greeting {
+    font-size: 1.3em;
+    font-weight: bold;
+    color: #667eea;
+    margin-bottom: 15px;
+}
+
+.message {
+    font-size: 1em;
+    color: #555;
+    line-height: 1.8;
+    margin-bottom: 15px;
+}
+
+.signature {
+    font-style: italic;
+    color: #764ba2;
+    margin-top: 20px;
+    font-weight: 500;
+}
+
+.btn {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    border: none;
+    padding: 15px 40px;
+    font-size: 1.1em;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 5px 15px rgba(102, 126, 234, 0.4);
+    margin-top: 20px;
+    font-weight: bold;
+}
+
+.btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(102, 126, 234, 0.6);
+}
+
+.btn:active {
+    transform: translateY(-1px);
+}
+
+/* Confetti effect */
+.confetti-container {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: 1000;
+}
+
+.confetti {
+    position: absolute;
+    width: 10px;
+    height: 10px;
+    background: #667eea;
+    animation: fall 3s linear forwards;
+}
+
+@keyframes fall {
+    to {
+        transform: translateY(100vh) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+/* Floating stars */
+.floating-elements {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: 1;
+}
+
+.star {
+    position: absolute;
+    font-size: 2em;
+    animation: float 6s ease-in-out infinite;
+    opacity: 0.6;
+}
+
+.star:nth-child(1) {
+    top: 10%;
+    left: 10%;
+    animation-delay: 0s;
+}
+
+.star:nth-child(2) {
+    top: 20%;
+    right: 10%;
+    animation-delay: 1s;
+}
+
+.star:nth-child(3) {
+    top: 50%;
+    left: 5%;
+    animation-delay: 2s;
+}
+
+.star:nth-child(4) {
+    bottom: 20%;
+    right: 15%;
+    animation-delay: 1.5s;
+}
+
+.star:nth-child(5) {
+    bottom: 10%;
+    left: 20%;
+    animation-delay: 2.5s;
+}
+
+@keyframes float {
+    0%, 100% {
+        transform: translateY(0px);
+    }
+    50% {
+        transform: translateY(-20px);
+    }
+}
+
+/* Responsive design */
+@media (max-width: 600px) {
+    .card {
+        padding: 40px 20px;
+    }
+
+    .title {
+        font-size: 2em;
+    }
+
+    .letter {
+        padding: 20px;
+    }
+
+    .message {
+        font-size: 0.95em;
+    }
+
+    .flower {
+        width: 60px;
+        height: 60px;
+    }
+
+    .petal {
+        width: 15px;
+        height: 22px;
+    }
+
+    .flower .center {
+        width: 12px;
+        height: 12px;
+    }
+
+    .selector-buttons {
+        flex-direction: column;
+    }
+
+    .gift-btn {
+        width: 100%;
+    }
+
+    .large-flowers {
+        gap: 20px;
+    }
+
+    .flower-large {
+        width: 100px;
+        height: 100px;
+    }
+}
